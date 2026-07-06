@@ -1,4 +1,4 @@
-# Dat Le — Data Portfolio
+# Dat Le - Data Portfolio
 
 MSBA Candidate | Data Engineering · Analytics · Visualization
 
