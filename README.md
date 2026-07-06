@@ -22,13 +22,17 @@ MSBA Candidate | Data Engineering · Analytics · Visualization
 <!-- Replace these with screenshots exported from Looker Studio -->
 <!-- Tip: File > Share > Download report → screenshot each page -->
 
-| National Trends | State Map |
+| Overview | State Snapshot (Bar) |
 |---|---|
-| ![National trend](assets/dashboard_national.png) | ![State map](assets/dashboard_state_map.png) |
+| ![Dashboard overview](assets/dashboard_overview.png) | ![State bar chart](assets/dashboard_state_bar.png) |
 
-| Correlation Analysis | Disability Type Breakdown |
+| State Snapshot (Bar 2) | Trends Over Time |
 |---|---|
-| ![Correlation](assets/dashboard_correlation.png) | ![Disability types](assets/dashboard_disability_type.png) |
+| ![State bar chart 2](assets/dashboard_state_bar2.png) | ![Trends line chart](assets/dashboard_trends_line.png) |
+
+| Scatter Analysis |
+|---|
+| ![Scatter chart](assets/dashboard_scatter.png) |
 
 **Links:**
 - [GitHub Repository](https://github.com/dat-c-le/enabled-talent-etl-pipeline)
