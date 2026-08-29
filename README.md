@@ -35,6 +35,7 @@ MSBA Candidate | Data Engineering · Analytics · Visualization
 | ![Scatter chart](assets/dashboard_scatter.png) |
 
 **Links:**
+- [Full case study →](case-studies/enabled-talent-etl-pipeline.md) (business problem, methodology, insights, recommendations)
 - [GitHub Repository](https://github.com/dat-c-le/enabled-talent-etl-pipeline)
 
 ---
