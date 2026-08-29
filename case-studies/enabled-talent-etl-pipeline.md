@@ -83,6 +83,27 @@ Once the warehouse was reliable, we ran Pearson correlation analysis across stat
 
 ## Recommendation
 
+### Where to expand first
+
+We turned the education/employment-rate insight above into a concrete shortlist: using the 2024 state-level ACS estimates, we scored all 50 states (DC and Puerto Rico excluded — different economic structure) on a composite of employment rate, some-college/associate-degree share (strongest positive driver, r = +0.58), less-than-high-school share (strongest negative driver, r = −0.79, inverted), and market size (log of the employed disability population).
+
+**Tier 1 — strong fit *and* real scale** (best first-wave candidates):
+
+| State | Disability employment rate | Some-college share | Employed disability population |
+|---|---|---|---|
+| Colorado | 36.7% | 32.5% | ~243,000 |
+| Washington | 31.9% | 34.4% | ~324,000 |
+| Minnesota | 33.5% | 31.7% | ~217,000 |
+| Oregon | 30.4% | 35.6% | ~193,000 |
+| Utah | 38.9% (highest in the U.S.) | 35.3% | ~134,000 |
+| Kansas | 33.1% | 33.6% | ~122,000 |
+
+**Tier 2 — strongest fit, smaller markets** (good pilot/partnership footholds, not a first HQ market): South Dakota, Nebraska, Idaho, Alaska, North Dakota, and Wyoming all score in the top 8 nationally on the same composite, but each has fewer than 100,000 employed disability-population individuals — better suited to a targeted employer pilot than a lead market.
+
+**Lower priority for a first wave, despite size:** California (~4.7M disability population), New York (~2.7M), and New Jersey (~1.0M) are the largest potential markets in the dataset but currently combine the lowest disability employment rates (27%, 26%, 29%) with the weakest education profiles we measured (highest less-than-high-school shares). We'd treat these as long-term markets that need deeper local workforce-program partnerships before a direct push, not markets to avoid.
+
+This ranking is a data-driven starting point built from public ACS variables only — it should be paired with each state's disability-employment-service infrastructure and Enabled Talent's existing employer relationships before finalizing a market list. The full state-by-state table is reproducible from `output/analysis/education_vs_employment.csv` and `talent_pool_vs_employment.csv` in the pipeline repo, or queryable directly in BigQuery.
+
 - **Prioritize by education infrastructure, not just population size.** Educational attainment — specifically some-college/associate-degree access and reducing the less-than-high-school share — is the strongest measurable lever tied to disability employment outcomes. States or regions with existing vocational and community-college pathways for people with disabilities are a stronger expansion signal than raw disability population count alone.
 - **Treat the disability-type correlations as descriptive, not directional.** They're useful for understanding what a state's disability population looks like, but shouldn't be read as "hire more people with X disability type raises employment" — pair them with local labor-market and program context before using them in an expansion decision.
 - **Assign one technical owner post-handoff.** ACS refreshes annually (after the new 1-year release), CPS can refresh monthly as new periods publish. The one step that can't be automated away is a human reviewing the validation report and confirming dashboard labels after each load — we recommend the client name one owner for that.
